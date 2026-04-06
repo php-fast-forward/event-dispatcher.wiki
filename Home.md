@@ -1,5 +1,5 @@
 
-This is an automatically generated documentation for **Fast-Forward PSR-14  Event Dispatcher is a simple and fast event dispatcher for PHP. It is designed to be lightweight and easy to use, while still providing all the features you need to build powerful applications.",**.
+This is an automatically generated documentation for **Fast-Forward PSR-14  Event Dispatcher is a simple and fast event dispatcher for PHP.**.
 
 ## Namespaces
 
