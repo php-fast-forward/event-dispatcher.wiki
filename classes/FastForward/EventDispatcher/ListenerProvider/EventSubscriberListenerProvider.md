@@ -57,6 +57,8 @@ Register a subscriber and index its declared listeners.
 public addSubscriber(\Symfony\Component\EventDispatcher\EventSubscriberInterface|string $eventSubscriber): void
 ```
 
+Pass an instance for subscribers with constructor dependencies.
+
 **Parameters:**
 
 | Parameter          | Type                                                                    | Description                                  |
@@ -65,6 +67,8 @@ public addSubscriber(\Symfony\Component\EventDispatcher\EventSubscriberInterface
 
 **Throws:**
 
+when a nonempty subscriber class requires constructor arguments
+- [`ArgumentCountError`](../../../ArgumentCountError)
 thrown when the provided class name is not a Symfony event subscriber
 - [`InvalidArgumentException`](../Exception/InvalidArgumentException)
 
